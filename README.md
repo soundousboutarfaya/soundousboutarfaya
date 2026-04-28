@@ -30,5 +30,5 @@ Français, anglais, arabe — les trois en natif.
 
 ### Contact
 
-soundousboutarfaya@yahoo.frcuriosité d'une développeuse débutante. »</em>
+soundousboutarfaya@yahoo.fr curiosité d'une développeuse débutante. »</em>
 </p>
