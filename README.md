@@ -20,9 +20,11 @@ Backend, mainly. APIs, database design, business logic. Everything that happens 
 **Tools** — Git, Linux, VS Code
 **Concepts** — Object-oriented programming, relational databases, REST APIs, testing
 
-### Right now
+### Projects
 
-I'm building a medical appointment management API with FastAPI and SQLAlchemy. The project is directly inspired by my experience in clinics: double-booking, availability management, record confidentiality. Problems I lived through on the user side, and that I'm now tackling on the developer side.
+**[medical-appointments-api](https://github.com/soundousboutarfaya/medical-appointments-api)** — A REST API for managing medical appointments, built with FastAPI and SQLAlchemy. Directly inspired by my experience in clinics: double-booking, availability management, record confidentiality. Problems I lived through on the user side, and that I tackled on the developer side. *Complete — 69 tests passing.*
+
+**[horizon](https://github.com/soundousboutarfaya/horizon)** — A civic-tech web app that lets Montréal residents report unsanitary housing, map it, and cross-reference it with the city's official open data on sanitation convictions. Built with Node.js, Express, SQLite, and vanilla JavaScript (Leaflet + Chart.js).
 
 ### Languages
 
